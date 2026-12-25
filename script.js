@@ -57,17 +57,17 @@ const musicIcon = document.getElementById('music-icon');
 // ===== DATA FOTO POLAROID (Ganti sesuai fotomu) =====
 const MEMORIES_DATA = [
   {
-    img: 'assets/image/1.png',
+    img: 'assets/image/1.PNG',
     desc: 'Wishing you brighter days ahead',
     date: 'June 2025'
   },
   {
-    img: 'assets/image/2.png',
+    img: 'assets/image/2.PNG',
     desc: 'Good times we once shared',
     date: 'September 2025'
   },
   {
-    img: 'assets/image/3.png',
+    img: 'assets/image/3.PNG ',
     desc: 'Partners in every random adventure',
     date: 'November 2025'
   }
